@@ -1,0 +1,28 @@
+{
+  "google_rating": "3.5/5",
+  "tripadvisor_rating": "4.0/5",
+  "total_reviews": "7+",
+  "reviews": [
+    {
+      "author": "TripAdvisor User",
+      "rating": 5,
+      "text": "Gemütliches Studentencafé at the Free University Berlin. They serve excellent fair trade coffee and the atmosphere is peaceful and welcoming.",
+      "date": "2024",
+      "source": "TripAdvisor"
+    },
+    {
+      "author": "Local Visitor",
+      "rating": 4,
+      "text": "Great location at FU Berlin. The organic cakes are delicious and they have a nice selection of Mediterranean snacks including couscous salads and filled pastries.",
+      "date": "2024",
+      "source": "TripAdvisor"
+    },
+    {
+      "author": "Student Review",
+      "rating": 4,
+      "text": "Perfect study spot! Good coffee, quiet atmosphere, and friendly service. The date bars with sesame are particularly tasty.",
+      "date": "2024",
+      "source": "Google"
+    }
+  ]
+}

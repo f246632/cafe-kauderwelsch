@@ -1,0 +1,66 @@
+{
+  "menu_categories": [
+    {
+      "category": "Coffee & Drinks",
+      "items": [
+        {
+          "name": "Fair Trade Coffee",
+          "description": "Freshly brewed organic coffee",
+          "specialty": true
+        },
+        {
+          "name": "Espresso",
+          "description": "Classic Italian espresso"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso with steamed milk"
+        },
+        {
+          "name": "Latte Macchiato",
+          "description": "Layered coffee drink"
+        },
+        {
+          "name": "Tea Selection",
+          "description": "Große Auswahl an Teesorten (Large tea selection)",
+          "specialty": true
+        }
+      ]
+    },
+    {
+      "category": "Food & Snacks",
+      "items": [
+        {
+          "name": "Organic Cakes",
+          "description": "Freshly baked organic cakes",
+          "specialty": true
+        },
+        {
+          "name": "Filled Pastries",
+          "description": "Mediterranean-style filled pastry bags"
+        },
+        {
+          "name": "Couscous Salad",
+          "description": "Fresh Mediterranean couscous salad",
+          "specialty": true
+        },
+        {
+          "name": "Date Bars with Sesame",
+          "description": "Sweet and nutritious date bars",
+          "specialty": true
+        },
+        {
+          "name": "Chocolate Bars",
+          "description": "Selection of quality chocolate"
+        }
+      ]
+    }
+  ],
+  "features": [
+    "Fair Trade Coffee",
+    "Organic Ingredients",
+    "Mediterranean Cuisine",
+    "Vegan Options Available",
+    "Student-Friendly Prices"
+  ]
+}
